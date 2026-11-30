@@ -1,0 +1,5 @@
+:HL["/sigaida-website-pages/_next/static/chunks/0t8y8ijqssacy.css","style"]
+:HL["/sigaida-website-pages/ml_scope/aida-logo.jpeg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"EOf_9dOW4EBgjjmMefKev","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
